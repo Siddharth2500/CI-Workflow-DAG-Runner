@@ -1,4 +1,4 @@
-# 🧩 CI Workflow DAG Runner — Local CI/CD Simulator with Caching & Retries
+# 🧩 CI Workflow DAG Runner  Local CI/CD Simulator with Caching & Retries
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)  
 ![CI/CD](https://img.shields.io/badge/CI/CD-DAG_Workflows-2088FF?logo=githubactions)  
