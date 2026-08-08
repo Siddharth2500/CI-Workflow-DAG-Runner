@@ -24,7 +24,7 @@
 | Artifacts| Filesystem     | Stored under `./artifacts/<job>/...`        |
 | CI/CD   | GitHub Actions  | Can be embedded in workflows                |
 
----
+------
 
 ## 📦 Repository Structure
 
